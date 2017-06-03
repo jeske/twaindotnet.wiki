@@ -14,7 +14,7 @@ I have incremental progress working by adding memory buffer transfers to the twa
 
 ### Wia
 
-Another option is to use the low-level WIA COM interface, which supports callback-based streaming transfers.
+Another option is to use the low-level WIA COM interface, which supports callback-based streaming transfers. It appears to still be a blocking call, but perhaps it can be called in a background thread?
 
 * Overview Tutorial (for WIA 1.0)
   * https://msdn.microsoft.com/en-us/library/windows/desktop/ms629859(v=vs.85).aspx
