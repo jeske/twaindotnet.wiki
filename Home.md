@@ -1,6 +1,12 @@
 ### Jeske's notes on Scanning
 
-My interest is in non-blocking scan UI. I have this semi-working on the twain driver. It provides incremental status, but it's still locking the message pump. It looks easy to at least process a few message pump messages in between buffers, but it appears it still has to happen on the main thread.
+My interest is in non-blocking scan UI. 
+
+### Twain
+
+I have this semi-working on the twain driver. It provides incremental status, but it's still locking the message pump. It looks easy to at least process a few message pump messages in between buffers, but it appears it still has to happen on the main thread.
+
+### Wia
 
 Another option is to use the low-level WIA COM interface, which supports callback-based streaming transfers.
 
