@@ -2,6 +2,8 @@
 
 My interest is in non-blocking incremental progress scan UI. 
 
+Of course I'd like to do this in a background thread, but if that's not possible, I'll have to use a separate worker process. 
+
 Patches to include:
 * https://github.com/tmyroadctfig/twaindotnet/compare/master...vincenormand:patch-2
 * https://github.com/tmyroadctfig/twaindotnet/compare/master...ijourneaux:master
