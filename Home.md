@@ -1,10 +1,10 @@
 ### Jeske's notes on Scanning
 
-My interest is in non-blocking scan UI. 
+My interest is in non-blocking incremental progress scan UI. 
 
 ### Twain
 
-I have this semi-working on the twain driver. It provides incremental status, but it's still locking the message pump. It looks easy to at least process a few message pump messages in between buffers, but it appears it still has to happen on the main thread.
+I have incremental progress working by adding memory buffer transfers to the twaindotnet library. This provides incremental status, but it's still locking the message pump. It looks easy to at least process a few message pump messages in between buffers, but if the twain memory buffer calls have to happen on the main thread the Application UI is not going to be "responsive". 
 
 ### Wia
 
