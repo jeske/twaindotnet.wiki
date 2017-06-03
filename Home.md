@@ -24,6 +24,9 @@ Another option is to use the low-level WIA COM interface, which supports callbac
   * https://msdn.microsoft.com/en-us/library/windows/hardware/ff552739(v=vs.85).aspx
 * WIA 2.0 streaming data transfer
   * https://msdn.microsoft.com/en-us/library/windows/desktop/aa359866(v=vs.85).aspx
+* IWiaDataTransfer::idtGetBandedData
+  * https://msdn.microsoft.com/en-us/library/windows/desktop/ms630151(v=vs.85).aspx
+
 
 ### Mac
 
