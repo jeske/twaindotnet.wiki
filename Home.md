@@ -2,6 +2,12 @@
 
 My interest is in non-blocking incremental progress scan UI. 
 
+Patches to include:
+* https://github.com/tmyroadctfig/twaindotnet/compare/master...vincenormand:patch-2
+* https://github.com/tmyroadctfig/twaindotnet/compare/master...ijourneaux:master
+* this is not a good patch, but is this splitting something that happens?
+  * https://github.com/takamin/twaindotnet/commit/9a40a12768e1407a7e2e18018848e4afa9f0f3d8
+
 ### Twain
 
 I have incremental progress working by adding memory buffer transfers to the twaindotnet library. This provides incremental status, but it's still locking the message pump. It looks easy to at least process a few message pump messages in between buffers, but if the twain memory buffer calls have to happen on the main thread the Application UI is not going to be "responsive". 
