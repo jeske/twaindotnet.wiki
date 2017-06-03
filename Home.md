@@ -1,8 +1,17 @@
 ### Jeske's notes on Scanning
 
-My interest is in non-blocking incremental progress scan UI. 
+My interest is in non-blocking scan UI with incremental progress. Where you can work with the main app while it's scanning.
 
-I'd prefer to do this in a background thread, but if that's not possible (as these APIs all seem to want to popup dialogs to the user in some situations), I can use a separate worker process.
+It seems the only way to guarantee this is to run the scanner in a separate process.. since these scanner drivers always seem to want to run in the UI thread so they can popup dialogs and such.
+
+### Child Processes
+
+The child process and main process will have to communicate via IPC. The scan data should be provided via shared memory, mostly to cut down on memory consumption. The simplest way to communicate between the processes is probably .NET remoting.
+
+* https://stackoverflow.com/questions/3342941/kill-child-process-when-parent-process-is-killed
+* https://www.codeproject.com/Articles/14791/NET-Remoting-with-an-easy-example
+
+## Twain incremental scanning
 
 Patches to include:
 * https://github.com/tmyroadctfig/twaindotnet/compare/master...vincenormand:patch-2
@@ -29,9 +38,6 @@ Another option is to use the low-level WIA COM interface, which supports callbac
 * IWiaDataTransfer::idtGetBandedData
   * https://msdn.microsoft.com/en-us/library/windows/desktop/ms630151(v=vs.85).aspx
 
-### Child Processes
-
-* https://stackoverflow.com/questions/3342941/kill-child-process-when-parent-process-is-killed
 
 ### Mac
 
