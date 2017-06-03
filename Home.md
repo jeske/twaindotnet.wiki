@@ -29,6 +29,9 @@ Another option is to use the low-level WIA COM interface, which supports callbac
 * IWiaDataTransfer::idtGetBandedData
   * https://msdn.microsoft.com/en-us/library/windows/desktop/ms630151(v=vs.85).aspx
 
+### Child Processes
+
+* https://stackoverflow.com/questions/3342941/kill-child-process-when-parent-process-is-killed
 
 ### Mac
 
