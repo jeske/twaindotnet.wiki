@@ -7,14 +7,6 @@ My interest is in non-blocking scan UI with incremental progress. Where you can 
 
 It seems the only way to guarantee this is to run the scanner in a separate process.. since these scanner drivers always seem to want to run in the UI thread so they can popup dialogs and such.
 
-### Child Processes
-
-The child process and main process will have to communicate via IPC. Ideally, the scan data should be provided via shared memory, mostly to cut down on memory consumption. The simplest way to communicate between the processes is probably .NET remoting.
-
-* https://stackoverflow.com/questions/3342941/kill-child-process-when-parent-process-is-killed
-* https://www.codeproject.com/Articles/14791/NET-Remoting-with-an-easy-example
-* https://stackoverflow.com/questions/837488/how-can-i-get-the-applications-path-in-a-net-console-application
-  * AppDomain.CurrentDomain.BaseDirectory
 
 ### Twain community patches
 
