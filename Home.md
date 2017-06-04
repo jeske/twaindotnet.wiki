@@ -10,6 +10,7 @@ The child process and main process will have to communicate via IPC. The scan da
 
 * https://stackoverflow.com/questions/3342941/kill-child-process-when-parent-process-is-killed
 * https://www.codeproject.com/Articles/14791/NET-Remoting-with-an-easy-example
+* https://stackoverflow.com/questions/837488/how-can-i-get-the-applications-path-in-a-net-console-application
 
 ## Twain incremental scanning
 
