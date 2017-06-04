@@ -16,4 +16,6 @@ We need to:
 * Find out when the remote worker pops up a TWAIN dialog (to highlight and keep it ontop of our application)
   * https://stackoverflow.com/questions/7268302/get-the-titles-of-all-open-windows
 
+#### Debugging
 
+The main application compiled in DEBUG should not auto-launch the child process. Instead it should show a worker connection status UI and attempt to connect to a "well known port" for the worker. This will enable us to launch one or both parts of the application under a debugger. 
