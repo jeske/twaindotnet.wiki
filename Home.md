@@ -1,17 +1,15 @@
 ### Jeske's notes on Scanning
 
-* [[Resetting TWAIN]]
+My interest is in non-blocking scan UI with incremental progress. Where you can work with the main app while it's scanning. It seems the only way to guarantee this is to run the scanner in a separate process.. since these scanner APIs (Twain/WIA) always run in the UI thread because they reserve the right to popup UI dialogs -- even when you request they don't. 
+
 * [[Child Processes]]
+* [[Resetting TWAIN]]
 * [[Available Scan APIs]]
-
-My interest is in non-blocking scan UI with incremental progress. Where you can work with the main app while it's scanning.
-
-It seems the only way to guarantee this is to run the scanner in a separate process.. since these scanner drivers always seem to want to run in the UI thread so they can popup dialogs and such.
-
 
 ### Twain community patches
 
-Patches to include:
+If I start doing more work on twaindotnet, these are patches I should consider merging in:
+
 * https://github.com/tmyroadctfig/twaindotnet/compare/master...vincenormand:patch-2
 * https://github.com/tmyroadctfig/twaindotnet/compare/master...ijourneaux:master
 * this is not a good patch, but is this splitting something that happens?
