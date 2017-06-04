@@ -1,5 +1,7 @@
 ### Jeske's notes on Scanning
 
+* [[Resetting TWAIN]]
+
 My interest is in non-blocking scan UI with incremental progress. Where you can work with the main app while it's scanning.
 
 It seems the only way to guarantee this is to run the scanner in a separate process.. since these scanner drivers always seem to want to run in the UI thread so they can popup dialogs and such.
