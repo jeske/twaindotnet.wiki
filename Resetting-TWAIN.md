@@ -1,0 +1,20 @@
+I would like a way to "hard reset" TWAIN, when it's stuck on an existing operation.. without waiting for the long ~5 minute twain timeout.
+
+#### Handling Sequence Error, page 3-26 
+
+```
+if (TWCC_SEQERROR)
+ // Assume State 7, start backing out from State 7 until
+ // the Condition Code != TWCC_SEQERROR
+ State 7 to 6 DG_CONTROL / DAT_PENDINGXFERS / MSG_ENDXFER
+ State 6 to 5 DG_CONTROL / DAT_PENDINGXFERS / MSG_RESET
+ State 5 to 4 DG_CONTROL / DAT_USERINTERFACE / MSG_DISABLEDS
+ State 4 to 3 DG_CONTROL / DAT_IDENTITY / MSG_CLOSEDS
+```
+
+#### Unexpected display of UI, page 3-28
+
+> It is important to note that if an application requests the User Interface be suppressed, and the data source returns a code of TWRC_CHECKSTATUS, this means only that User Interface suppression was not possible. The transition to State 5 still occurred.
+
+#### See Handling Status Returns, page 3-28
+
