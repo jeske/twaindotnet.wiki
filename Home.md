@@ -1,6 +1,7 @@
 ### Jeske's notes on Scanning
 
 * [[Resetting TWAIN]]
+* [[Child Processes]]
 
 My interest is in non-blocking scan UI with incremental progress. Where you can work with the main app while it's scanning.
 
