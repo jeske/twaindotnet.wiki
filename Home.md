@@ -6,7 +6,7 @@ It seems the only way to guarantee this is to run the scanner in a separate proc
 
 ### Child Processes
 
-The child process and main process will have to communicate via IPC. The scan data should be provided via shared memory, mostly to cut down on memory consumption. The simplest way to communicate between the processes is probably .NET remoting.
+The child process and main process will have to communicate via IPC. Ideally, the scan data should be provided via shared memory, mostly to cut down on memory consumption. The simplest way to communicate between the processes is probably .NET remoting.
 
 * https://stackoverflow.com/questions/3342941/kill-child-process-when-parent-process-is-killed
 * https://www.codeproject.com/Articles/14791/NET-Remoting-with-an-easy-example
