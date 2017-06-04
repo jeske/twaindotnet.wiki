@@ -12,7 +12,7 @@ The child process and main process will have to communicate via IPC. The scan da
 * https://www.codeproject.com/Articles/14791/NET-Remoting-with-an-easy-example
 * https://stackoverflow.com/questions/837488/how-can-i-get-the-applications-path-in-a-net-console-application
 
-## Twain incremental scanning
+### Twain community patches
 
 Patches to include:
 * https://github.com/tmyroadctfig/twaindotnet/compare/master...vincenormand:patch-2
