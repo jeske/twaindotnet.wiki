@@ -1,5 +1,9 @@
 I would like a way to "hard reset" TWAIN, when it's stuck on an existing operation.. without waiting for the long ~5 minute twain timeout. I have not figured out how to do this yet. These are some ideas I'm collecting to try.
 
+#### See Handling Status Returns, page 3-28
+
+Start by checking and printing the detailed status return code after errors
+
 #### Handling Sequence Error, page 3-26 
 
 ```
@@ -15,8 +19,6 @@ if (TWCC_SEQERROR)
 #### Unexpected display of UI, page 3-28
 
 > It is important to note that if an application requests the User Interface be suppressed, and the data source returns a code of TWRC_CHECKSTATUS, this means only that User Interface suppression was not possible. The transition to State 5 still occurred.
-
-#### See Handling Status Returns, page 3-28
 
 #### Check Pending Xfers, page 8-54
 
