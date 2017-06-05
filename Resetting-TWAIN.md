@@ -18,3 +18,12 @@ if (TWCC_SEQERROR)
 
 #### See Handling Status Returns, page 3-28
 
+#### Check Pending Xfers, page 8-54
+
+```
+DG_CONTROL / DAT_PENDINGXFERS / MSG_ENDXFER
+DG_CONTROL / DAT_PENDINGXFERS / MSG_GET
+DG_CONTROL / DAT_PENDINGXFERS / MSG_RESET
+```
+
+
