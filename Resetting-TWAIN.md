@@ -1,4 +1,4 @@
-I would like a way to "hard reset" TWAIN, when it's stuck on an existing operation.. without waiting for the long ~5 minute twain timeout.
+I would like a way to "hard reset" TWAIN, when it's stuck on an existing operation.. without waiting for the long ~5 minute twain timeout. I have not figured out how to do this yet. These are some ideas I'm collecting to try.
 
 #### Handling Sequence Error, page 3-26 
 
