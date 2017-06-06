@@ -6,8 +6,8 @@
 * add page sorter / ADF support
   * extend remoting API to handle multiple pages
 * add PDF support
-  * PDF Clown - LGPLv3
-  * PDF File Writer - 
+  * PDF Clown - LGPLv3 - looks like the way to go, read/write/raster
+  * PDF File Writer - only write
 
 
 #### eventually
