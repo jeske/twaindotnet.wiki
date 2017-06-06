@@ -10,6 +10,8 @@
 
 #### eventually
 
+* support searchable PDF (w/OCR)
+  * [searchable PDF brief](https://www.aquaforest.com/files/searchable%20pdf.pdf)
 * discover twain client windows, initially center them, keep them "on top"
   * keep them relatively positioned from the app window, when the app window moves 
 * support HiDPI 
