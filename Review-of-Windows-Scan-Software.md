@@ -7,7 +7,7 @@
     * nice contrast presets for white backgrounds
   * Paperless - even more clunky than paperport, 2 scan windows plus modal progress
 
-* Multi-Page
+* Multi-Page ADF and PDF
   * VueScan - nice non-modal scan feedback, but multi-page workflow is broken horrible
   * Mac Image Capture - nice non-modal scan feedback, barely usable multi-page
   * PaperScan - modal TWAIN dialog, clean WPF UI, page-sorter, highlighting
@@ -15,6 +15,7 @@
   * Nuance OmniPage - ??, no trial
     * vs Paperport: better OCR, colored-text, 120 languages, including Japanese, Korean, and Chinese
 
-* Single-Page
+* Single-Image
   * ScanSpeeder - photo scanner, designed to auto-segment photos
-  * NAPS2 - open source, doesn't work with my scanner
+  * Windows Fax and Scan - doesn't support PDF 
+  * NAPS2 - open source, OCR, PDF, but it doesn't support ADF
