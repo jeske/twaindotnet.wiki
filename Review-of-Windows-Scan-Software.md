@@ -1,0 +1,19 @@
+
+
+* Multi-Page with document management w/OCR
+  * Nuance Paperport - clunky popups and modal dialogs
+    * + PDF form field creation
+    * + secure PDF support
+    * + nice contrast presets for white backgrounds
+  * Paperless - even more clunky
+
+* Multi-Page
+  * VueScan - nice non-modal scan feedback, but multi-page workflow is broken horrible
+  * PaperScan - modal TWAIN dialog, clean WPF UI, page-sorter, highlighting
+  * Readiris Pro 16 - modal scan dialog, no trial
+  * Nuance OmniPage - ??, no trial
+    * vs Paperport: better OCR, colored-text, 120 languages, including Japanese, Korean, and Chinese
+
+* Single-Page
+  * ScanSpeeder - photo scanner, designed to auto-segment photos
+  * NAPS2 - open source, doesn't work with my scanner
