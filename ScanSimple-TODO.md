@@ -1,8 +1,12 @@
 
-* build "incoming pages UI", with scan-progress and cancel button
-* add multi-page scanning support 
+* add scan-progress and cancel button
+* add scanner selector
 * change twaindotnet incremental code to send incremental bitmap updates
-* extend remoting API to handle incremental updates, and multiple pages
+  * extend remoting API to handle incremental updates (and multi-page)
+* add page sorter / ADF support
+  * extend remoting API to handle multiple pages
+* add PDF support
+
 
 #### eventually
 
