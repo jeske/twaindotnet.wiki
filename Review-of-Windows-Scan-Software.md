@@ -5,7 +5,7 @@
     * PDF form field creation
     * secure PDF support
     * nice contrast presets for white backgrounds
-  * Paperless - even more clunky
+  * Paperless - even more clunky than paperport, 2 scan windows plus modal progress
 
 * Multi-Page
   * VueScan - nice non-modal scan feedback, but multi-page workflow is broken horrible
