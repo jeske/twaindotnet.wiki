@@ -5,6 +5,7 @@ My interest is in non-blocking scan UI with incremental progress. Where you can 
 * [[Child Processes]]
 * [[Resetting TWAIN]]
 * [[Available Scan APIs]]
+* [[Review of Windows Scan Software]]
 
 ### Twain community patches
 
