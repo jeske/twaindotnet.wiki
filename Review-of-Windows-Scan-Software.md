@@ -2,9 +2,9 @@
 
 * Multi-Page with document management w/OCR
   * Nuance Paperport - clunky popups and modal dialogs
-    * + PDF form field creation
-    * + secure PDF support
-    * + nice contrast presets for white backgrounds
+    * PDF form field creation
+    * secure PDF support
+    * nice contrast presets for white backgrounds
   * Paperless - even more clunky
 
 * Multi-Page
