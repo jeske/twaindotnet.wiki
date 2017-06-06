@@ -9,6 +9,7 @@
 
 * Multi-Page
   * VueScan - nice non-modal scan feedback, but multi-page workflow is broken horrible
+  * Mac Image Capture - nice non-modal scan feedback, barely usable multi-page
   * PaperScan - modal TWAIN dialog, clean WPF UI, page-sorter, highlighting
   * Readiris Pro 16 - modal scan dialog, no trial
   * Nuance OmniPage - ??, no trial
