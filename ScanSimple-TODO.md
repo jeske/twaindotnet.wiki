@@ -1,3 +1,4 @@
+* [my bigger TODO list](https://docs.google.com/document/d/1-zL3-wDo6Fhu96E2xGHGG0luGgXgvXHc_nxedwUyQHs/edit)
 
 * add scan-progress and cancel button
 * add scanner selector
